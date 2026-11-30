@@ -1,0 +1,64 @@
+{
+  "id": "lemo.dataviz",
+  "name": "Dataviz",
+  "family": "lemo-opuscar",
+  "version": "0.1.0",
+  "status": "verified",
+  "source": {
+    "repo": "",
+    "commit": "9eb7739a0fca4c6990fe966cb8b87b1930f7193a",
+    "path": "styles/dataviz/demo",
+    "license": "MIT"
+  },
+  "engine": {
+    "stack": [
+      "canvas2d",
+      "ffmpeg"
+    ],
+    "audio": "none (picture-only vendor)",
+    "runtime": [
+      "node>=20",
+      "ffmpeg>=7",
+      "chromium-headless-shell"
+    ]
+  },
+  "content_types": [
+    "reel",
+    "story"
+  ],
+  "aspect": {
+    "native": "16:9",
+    "ported": [
+      "9:16"
+    ],
+    "target": [
+      "9:16",
+      "4:5"
+    ]
+  },
+  "inputs_required": [
+    "text_brief"
+  ],
+  "determinism": {
+    "seeded": true,
+    "seed_strategy": "fixed-seed mulberry/hash noise (render/_core/lib.js) for paper and pencil jitter; marks a function of t; grep clean of Math.random / Date.now / performance.now (verified)",
+    "reproducible": true
+  },
+  "captions": {
+    "hook_support": "hook = opening headline in top third + first surprising mark or handwritten question, pencil moving within ~2s; captions are a figure caption (serif <=2 lines under a hairline rule, mono kicker) on a paper band, held >= max(1.8s, speech+0.6s)",
+    "safe_zones_9x16": "all text inside central 84% height (y 154..1766 of 1080x1920); hook headline y~180..560, caption band y~1500..1720, side margins >=48px",
+    "toggle": "?nosub drops the figure-caption band (renderFilm nosub flag); chart + pencil notes read complete without it"
+  },
+  "authoring_model": "agent-authors-per-piece",
+  "visibility": "public",
+  "origin": "vendored",
+  "thumbnail": "thumbnail.jpg",
+  "motion": {
+    "step_fps": 12,
+    "camera_fps": 24,
+    "physics_model": "2D vector on t; batch-retrofit default \u2014 refine the derivation in STYLE.md \u00a75 per _shared/MOTION.md"
+  },
+  "qa": {
+    "motion_review": "2026-11-20 batch retrofit: motion standard applied; fps grid + physics_model default derived from the engine; reference look verified on vendor; per-piece motion is authored against _shared/MOTION.md via the composer. Reference clip not re-watched in this batch."
+  }
+}

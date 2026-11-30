@@ -1,0 +1,11 @@
+.git
+**/.status/
+**/__pycache__/
+*.pyc
+*.pyo
+*.bin
+node_modules/
+*.mp4
+backend/_render_probe.py
+backend/render.log
+.env

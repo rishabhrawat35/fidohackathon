@@ -1,0 +1,22 @@
+{
+  "id": "edit.word_timing",
+  "name": "Word-level speech timing",
+  "version": "3ccc17b8de34f305300f8a3fd3c9f76ba820c0d0",
+  "source": {
+    "repo": "",
+    "commit": "3ccc17b8de34f305300f8a3fd3c9f76ba820c0d0",
+    "license": "BSD-4-Clause",
+    "path": "whisperx/alignment.py"
+  },
+  "provenance": "word_timing/PROVENANCE.md",
+  "artifact_type": "word-timings",
+  "input_kinds": ["footage", "video", "audio"],
+  "params_schema": {
+    "device": {"type": "string", "default": "cpu", "desc": "cpu | cuda — pinned to cpu for Apple-Silicon/CPU boxes"},
+    "model": {"type": "string", "default": "base", "desc": "whisper model size"}
+  },
+  "determinism": {"seeded": true, "note": "greedy decode at a fixed model+device is reproducible"},
+  "runtime": ["whisperx", "whisper.cpp"],
+  "entrypoint": "word_timing:run",
+  "io": {"input": "footage", "output": "word-timings"}
+}

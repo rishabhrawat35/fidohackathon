@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reel Studio</title>
+  <link href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.17.0/dist/tabler-icons.min.css" rel="stylesheet">
+  <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+  <main class="wrap">
+    <header class="head">
+      <div class="head-title">
+        <h1>Reel Studio</h1>
+        <span class="pill">reel</span>
+      </div>
+      <p class="sub">Turn a script into a finished reel. Pick a look, drop your words, let it edit the voice.</p>
+    </header>
+
+    <section class="block">
+      <h2>Select your style</h2>
+      <div id="styles" class="styles-row" aria-live="polite"></div>
+      <p id="styles-error" class="inline-error" hidden></p>
+    </section>
+
+    <section class="block">
+      <h2>Your script</h2>
+      <textarea id="script" rows="6" placeholder="Paste your script here — the words you want spoken in the reel."></textarea>
+    </section>
+
+    <section class="hero">
+      <h2 class="hero-title"><i class="ti ti-microphone"></i> Voice superpowers</h2>
+      <label class="feat">
+        <input type="checkbox" id="feat-captions" checked>
+        <span>
+          <span class="feat-label">Captions in any language</span>
+          <span class="feat-desc">Burn word-timed captions from your voice, auto-detected language.</span>
+        </span>
+      </label>
+      <label class="feat">
+        <input type="checkbox" id="feat-trim" checked>
+        <span>
+          <span class="feat-label">Trim the dead air</span>
+          <span class="feat-desc">Cut silences and long pauses from your recording automatically.</span>
+        </span>
+      </label>
+      <label class="feat">
+        <input type="checkbox" id="feat-besttake">
+        <span>
+          <span class="feat-label">Pick the best take</span>
+          <span class="feat-desc">Said a line twice? It keeps the cleanest one and drops the rest.</span>
+        </span>
+      </label>
+    </section>
+
+    <section class="block">
+      <h2>Add your footage <span class="optional">optional</span></h2>
+      <label class="drop" for="footage">
+        <i class="ti ti-upload"></i>
+        <span>Drop a clip to caption and trim, or skip and we animate it.</span>
+        <input type="file" id="footage" accept="video/*">
+        <span id="footage-name" class="footage-name"></span>
+      </label>
+    </section>
+
+    <div class="cart">
+      <span id="cart-label">Cart · 0 style selected</span>
+      <button id="build" class="build-btn" disabled>
+        <i class="ti ti-player-play"></i> Build
+      </button>
+    </div>
+    <p id="build-error" class="inline-error" hidden></p>
+
+    <section class="block">
+      <h2>Creations</h2>
+      <div id="creations" aria-live="polite"></div>
+      <p id="creations-error" class="inline-error" hidden></p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+# Engine runtime state (per-account DBs, render scratch)
+**/.status/
+# Large model binaries — downloaded at build time, never committed (GitHub 100MB limit)
+*.bin
+# Rendered outputs
+*.mp4
+# Node (only playwright-core, installed at build)
+node_modules/
+# Local env
+.env
+.DS_Store

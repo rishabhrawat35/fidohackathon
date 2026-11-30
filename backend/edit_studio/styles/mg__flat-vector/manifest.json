@@ -1,0 +1,65 @@
+{
+  "id": "mg.flatvector",
+  "name": "Flat Vector",
+  "family": "mg-styles-15",
+  "version": "0.1.0",
+  "status": "verified",
+  "source": {
+    "repo": "",
+    "commit": "269f6ed788cf60aaf9c276b110c548d6e7d353e1",
+    "path": "demos/01-flat-vector",
+    "license": "MIT"
+  },
+  "engine": {
+    "stack": [
+      "canvas2d",
+      "ffmpeg"
+    ],
+    "audio": "none (picture-only vendor; upstream audio.py synthesis excluded)",
+    "runtime": [
+      "node>=20",
+      "ffmpeg>=7",
+      "chromium-headless-shell",
+      "npm deps: three@0.186.1"
+    ]
+  },
+  "content_types": [
+    "reel",
+    "story"
+  ],
+  "aspect": {
+    "native": "16:9",
+    "ported": [
+      "9:16"
+    ],
+    "target": [
+      "9:16",
+      "4:5"
+    ]
+  },
+  "inputs_required": [
+    "text_brief"
+  ],
+  "determinism": {
+    "seeded": true,
+    "seed_strategy": "frame-by-frame on t via window.renderAt(t); seeded mulberry32 rng in render/index.html (no Math.random/Date.now/performance.now in code; none found)",
+    "reproducible": true
+  },
+  "captions": {
+    "hook_support": "opening drop: saturated shape with anticipation-stretch-squash-overshoot in the top third within ~0.5s over a bold colour field",
+    "safe_zones_9x16": "all type inside central 84% height y154..1766 (IG status/CTA chrome clear), side margins >=48px; hook top third y180..560, caption band y1500..1720",
+    "toggle": "render without the pill/bubble caption band: the elastic shapes, character and logo lockup carry the story; captions are separate shapes drawn only when enabled"
+  },
+  "authoring_model": "agent-authors-per-piece",
+  "visibility": "public",
+  "origin": "vendored",
+  "thumbnail": "thumbnail.jpg",
+  "motion": {
+    "step_fps": 12,
+    "camera_fps": 24,
+    "physics_model": "2D vector on t; batch-retrofit default \u2014 refine the derivation in STYLE.md \u00a75 per _shared/MOTION.md"
+  },
+  "qa": {
+    "motion_review": "2026-11-20 batch retrofit: motion standard applied; fps grid + physics_model default derived from the engine; reference look verified on vendor; per-piece motion is authored against _shared/MOTION.md via the composer. Reference clip not re-watched in this batch."
+  }
+}

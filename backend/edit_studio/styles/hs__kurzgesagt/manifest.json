@@ -1,0 +1,65 @@
+{
+  "id": "hs.kurzgesagt",
+  "name": "Kurzgesagt Flat Explainer",
+  "family": "huashu-art-motion",
+  "version": "0.1.0",
+  "status": "verified",
+  "source": {
+    "repo": "",
+    "commit": "a97c45018d46e950d56d61981138e08f4e092909",
+    "path": "references/动画语法/y1_kurzgesagt.md + scripts/engine/clips/y1_kurzgesagt.js + examples/y1_kurzgesagt.json",
+    "license": "MIT"
+  },
+  "engine": {
+    "stack": [
+      "canvas2d",
+      "ffmpeg"
+    ],
+    "audio": "none (picture-only vendor; upstream koubo/audio TTS+music pipeline excluded)",
+    "runtime": [
+      "node>=20",
+      "ffmpeg>=7",
+      "system chromium (playwright-core)",
+      "shared engine: ../_hs_engine/ (huashu MIT canvas renderer + clip runtime + OFL fonts)"
+    ]
+  },
+  "content_types": [
+    "reel",
+    "story"
+  ],
+  "aspect": {
+    "native": "16:9",
+    "ported": [
+      "9:16"
+    ],
+    "target": [
+      "9:16",
+      "4:5"
+    ]
+  },
+  "inputs_required": [
+    "text_brief"
+  ],
+  "determinism": {
+    "seeded": true,
+    "seed_strategy": "frame-by-frame on t via window.renderAt(t) (-> huashu clip window.renderFrame(t)); the clip is a pure function of t over a fixed CLIP_SPEC (seeded star/particle fields via U.rng). No Math.random/Date.now/performance.now in the render path.",
+    "reproducible": true
+  },
+  "captions": {
+    "hook_support": "opening drop: the central concept-object pops in (backOut) over the dark field with its glow in the first ~0.5s; a label pill rides the top third",
+    "safe_zones_9x16": "all type inside central 84% height y154..1766 (IG status/CTA chrome clear), side margins >=48px; the clip grammar honours spec.safe {top,bottom} so pills never sit under the IG chrome",
+    "toggle": "spec.safe band + label cues are the captions; render with fewer/no text cues for a clean field. Picture-only."
+  },
+  "authoring_model": "agent-authors-per-piece",
+  "visibility": "public",
+  "origin": "vendored",
+  "motion": {
+    "step_fps": 30,
+    "camera_fps": 30,
+    "physics_model": "environment layers (stars, particles, glow) drift continuously; subject + labels change ONLY on narration beats then settle; pops use backOut(~1.1), scale travel uses log-lerp (CAM.zlerp)"
+  },
+  "qa": {
+    "motion_review": "../_shared/MOTION.md loop (0.5s-fully-still time kept minimal via env layers; no uniform slow push to fill pauses) + clip layout audit (render.py --audit)"
+  },
+  "thumbnail": "thumbnail.jpg"
+}

@@ -1,0 +1,541 @@
+{
+  "source": "lemomo-ai/lemo-opuscar",
+  "sha": "9eb7739a0fca4c6990fe966cb8b87b1930f7193a",
+  "count": 66,
+  "by_category": {
+    "modular-webgl": 32,
+    "modular-canvas2d": 26,
+    "inline-single-file": 3,
+    "inline-footage": 5
+  },
+  "styles": [
+    {
+      "slug": "archive-lighttable",
+      "category": "modular-webgl",
+      "webgl": true,
+      "core_deps": 0,
+      "modules": 2,
+      "self_contained": true
+    },
+    {
+      "slug": "art-deco",
+      "category": "modular-canvas2d",
+      "webgl": false,
+      "core_deps": 0,
+      "modules": 18,
+      "self_contained": true
+    },
+    {
+      "slug": "ascii-crt",
+      "category": "modular-webgl",
+      "webgl": true,
+      "core_deps": 0,
+      "modules": 4,
+      "self_contained": true
+    },
+    {
+      "slug": "backrooms",
+      "category": "modular-webgl",
+      "webgl": true,
+      "core_deps": 2,
+      "modules": 10,
+      "self_contained": false
+    },
+    {
+      "slug": "blueprint",
+      "category": "modular-webgl",
+      "webgl": true,
+      "core_deps": 0,
+      "modules": 6,
+      "self_contained": true
+    },
+    {
+      "slug": "brick-toy",
+      "category": "modular-webgl",
+      "webgl": true,
+      "core_deps": 2,
+      "modules": 6,
+      "self_contained": false
+    },
+    {
+      "slug": "briefing-board",
+      "category": "modular-canvas2d",
+      "webgl": false,
+      "core_deps": 0,
+      "modules": 1,
+      "self_contained": true
+    },
+    {
+      "slug": "caption-news",
+      "category": "modular-canvas2d",
+      "webgl": false,
+      "core_deps": 0,
+      "modules": 1,
+      "self_contained": true
+    },
+    {
+      "slug": "cel-anime-80s",
+      "category": "modular-webgl",
+      "webgl": true,
+      "core_deps": 0,
+      "modules": 17,
+      "self_contained": true
+    },
+    {
+      "slug": "chalkboard",
+      "category": "modular-webgl",
+      "webgl": true,
+      "core_deps": 1,
+      "modules": 11,
+      "self_contained": false
+    },
+    {
+      "slug": "circuit-board",
+      "category": "modular-canvas2d",
+      "webgl": false,
+      "core_deps": 1,
+      "modules": 14,
+      "self_contained": false
+    },
+    {
+      "slug": "city-symphony",
+      "category": "inline-single-file",
+      "webgl": false,
+      "core_deps": 0,
+      "modules": 0,
+      "self_contained": true
+    },
+    {
+      "slug": "countdown",
+      "category": "inline-footage",
+      "webgl": false,
+      "core_deps": 0,
+      "modules": 0,
+      "self_contained": true
+    },
+    {
+      "slug": "crayon-book",
+      "category": "modular-webgl",
+      "webgl": true,
+      "core_deps": 1,
+      "modules": 11,
+      "self_contained": false
+    },
+    {
+      "slug": "dark-keynote",
+      "category": "modular-canvas2d",
+      "webgl": false,
+      "core_deps": 1,
+      "modules": 6,
+      "self_contained": false
+    },
+    {
+      "slug": "data-physical",
+      "category": "modular-webgl",
+      "webgl": true,
+      "core_deps": 2,
+      "modules": 4,
+      "self_contained": false
+    },
+    {
+      "slug": "dataviz",
+      "category": "modular-canvas2d",
+      "webgl": false,
+      "core_deps": 1,
+      "modules": 4,
+      "self_contained": false
+    },
+    {
+      "slug": "desktop-flythrough",
+      "category": "modular-webgl",
+      "webgl": true,
+      "core_deps": 1,
+      "modules": 11,
+      "self_contained": false
+    },
+    {
+      "slug": "engraving",
+      "category": "modular-canvas2d",
+      "webgl": false,
+      "core_deps": 1,
+      "modules": 9,
+      "self_contained": false
+    },
+    {
+      "slug": "game-show",
+      "category": "inline-footage",
+      "webgl": false,
+      "core_deps": 0,
+      "modules": 0,
+      "self_contained": true
+    },
+    {
+      "slug": "glass-product",
+      "category": "modular-webgl",
+      "webgl": true,
+      "core_deps": 2,
+      "modules": 4,
+      "self_contained": false
+    },
+    {
+      "slug": "halftone-dossier",
+      "category": "inline-single-file",
+      "webgl": false,
+      "core_deps": 0,
+      "modules": 0,
+      "self_contained": true
+    },
+    {
+      "slug": "hd-2d",
+      "category": "modular-webgl",
+      "webgl": true,
+      "core_deps": 1,
+      "modules": 12,
+      "self_contained": false
+    },
+    {
+      "slug": "hologram-hud",
+      "category": "modular-canvas2d",
+      "webgl": false,
+      "core_deps": 0,
+      "modules": 5,
+      "self_contained": true
+    },
+    {
+      "slug": "impasto",
+      "category": "modular-webgl",
+      "webgl": true,
+      "core_deps": 0,
+      "modules": 15,
+      "self_contained": true
+    },
+    {
+      "slug": "ink-wash",
+      "category": "modular-webgl",
+      "webgl": true,
+      "core_deps": 1,
+      "modules": 19,
+      "self_contained": false
+    },
+    {
+      "slug": "iso-infographic",
+      "category": "modular-canvas2d",
+      "webgl": false,
+      "core_deps": 0,
+      "modules": 7,
+      "self_contained": true
+    },
+    {
+      "slug": "isometric-picture-book",
+      "category": "modular-canvas2d",
+      "webgl": false,
+      "core_deps": 0,
+      "modules": 6,
+      "self_contained": true
+    },
+    {
+      "slug": "kino-montage",
+      "category": "inline-single-file",
+      "webgl": false,
+      "core_deps": 0,
+      "modules": 0,
+      "self_contained": true
+    },
+    {
+      "slug": "lidar-survey",
+      "category": "modular-webgl",
+      "webgl": true,
+      "core_deps": 0,
+      "modules": 2,
+      "self_contained": false
+    },
+    {
+      "slug": "living-screencast",
+      "category": "modular-canvas2d",
+      "webgl": false,
+      "core_deps": 1,
+      "modules": 4,
+      "self_contained": false
+    },
+    {
+      "slug": "lowpoly-island",
+      "category": "modular-webgl",
+      "webgl": true,
+      "core_deps": 1,
+      "modules": 5,
+      "self_contained": false
+    },
+    {
+      "slug": "memphis-diorama",
+      "category": "modular-webgl",
+      "webgl": true,
+      "core_deps": 0,
+      "modules": 3,
+      "self_contained": false
+    },
+    {
+      "slug": "microgame",
+      "category": "modular-webgl",
+      "webgl": true,
+      "core_deps": 1,
+      "modules": 16,
+      "self_contained": false
+    },
+    {
+      "slug": "microscope",
+      "category": "modular-canvas2d",
+      "webgl": false,
+      "core_deps": 1,
+      "modules": 2,
+      "self_contained": false
+    },
+    {
+      "slug": "midcentury-toon",
+      "category": "modular-canvas2d",
+      "webgl": false,
+      "core_deps": 0,
+      "modules": 6,
+      "self_contained": true
+    },
+    {
+      "slug": "news-package",
+      "category": "modular-canvas2d",
+      "webgl": false,
+      "core_deps": 0,
+      "modules": 1,
+      "self_contained": true
+    },
+    {
+      "slug": "newsreel",
+      "category": "inline-footage",
+      "webgl": false,
+      "core_deps": 0,
+      "modules": 0,
+      "self_contained": true
+    },
+    {
+      "slug": "one-line",
+      "category": "modular-canvas2d",
+      "webgl": false,
+      "core_deps": 1,
+      "modules": 10,
+      "self_contained": false
+    },
+    {
+      "slug": "paper-lantern",
+      "category": "modular-webgl",
+      "webgl": true,
+      "core_deps": 0,
+      "modules": 7,
+      "self_contained": false
+    },
+    {
+      "slug": "paper-popup",
+      "category": "modular-webgl",
+      "webgl": true,
+      "core_deps": 0,
+      "modules": 11,
+      "self_contained": false
+    },
+    {
+      "slug": "papercut-red",
+      "category": "modular-canvas2d",
+      "webgl": false,
+      "core_deps": 1,
+      "modules": 16,
+      "self_contained": false
+    },
+    {
+      "slug": "pictogram-motion",
+      "category": "modular-canvas2d",
+      "webgl": false,
+      "core_deps": 0,
+      "modules": 3,
+      "self_contained": true
+    },
+    {
+      "slug": "pixel-rpg",
+      "category": "modular-canvas2d",
+      "webgl": false,
+      "core_deps": 0,
+      "modules": 11,
+      "self_contained": true
+    },
+    {
+      "slug": "printed-long-take",
+      "category": "modular-webgl",
+      "webgl": true,
+      "core_deps": 1,
+      "modules": 6,
+      "self_contained": false
+    },
+    {
+      "slug": "risograph",
+      "category": "modular-webgl",
+      "webgl": true,
+      "core_deps": 1,
+      "modules": 8,
+      "self_contained": false
+    },
+    {
+      "slug": "rubber-hose",
+      "category": "modular-canvas2d",
+      "webgl": false,
+      "core_deps": 1,
+      "modules": 11,
+      "self_contained": false
+    },
+    {
+      "slug": "satellite-briefing",
+      "category": "modular-webgl",
+      "webgl": true,
+      "core_deps": 1,
+      "modules": 4,
+      "self_contained": false
+    },
+    {
+      "slug": "scifi-toon",
+      "category": "modular-canvas2d",
+      "webgl": false,
+      "core_deps": 1,
+      "modules": 5,
+      "self_contained": false
+    },
+    {
+      "slug": "shadow-puppet",
+      "category": "modular-webgl",
+      "webgl": true,
+      "core_deps": 1,
+      "modules": 12,
+      "self_contained": false
+    },
+    {
+      "slug": "silent-film",
+      "category": "modular-webgl",
+      "webgl": true,
+      "core_deps": 0,
+      "modules": 14,
+      "self_contained": true
+    },
+    {
+      "slug": "silkscreen-poster",
+      "category": "modular-canvas2d",
+      "webgl": false,
+      "core_deps": 0,
+      "modules": 5,
+      "self_contained": true
+    },
+    {
+      "slug": "spy-titles",
+      "category": "modular-canvas2d",
+      "webgl": false,
+      "core_deps": 1,
+      "modules": 11,
+      "self_contained": false
+    },
+    {
+      "slug": "stained-glass",
+      "category": "modular-webgl",
+      "webgl": true,
+      "core_deps": 1,
+      "modules": 11,
+      "self_contained": false
+    },
+    {
+      "slug": "swiss-motion",
+      "category": "modular-canvas2d",
+      "webgl": false,
+      "core_deps": 0,
+      "modules": 3,
+      "self_contained": true
+    },
+    {
+      "slug": "teardown",
+      "category": "modular-webgl",
+      "webgl": true,
+      "core_deps": 2,
+      "modules": 6,
+      "self_contained": false
+    },
+    {
+      "slug": "telestrator",
+      "category": "inline-footage",
+      "webgl": false,
+      "core_deps": 0,
+      "modules": 0,
+      "self_contained": true
+    },
+    {
+      "slug": "tilt-shift",
+      "category": "modular-webgl",
+      "webgl": true,
+      "core_deps": 1,
+      "modules": 9,
+      "self_contained": false
+    },
+    {
+      "slug": "transit-map",
+      "category": "modular-webgl",
+      "webgl": true,
+      "core_deps": 1,
+      "modules": 4,
+      "self_contained": false
+    },
+    {
+      "slug": "ukiyoe",
+      "category": "modular-canvas2d",
+      "webgl": false,
+      "core_deps": 1,
+      "modules": 7,
+      "self_contained": false
+    },
+    {
+      "slug": "urban-sketch",
+      "category": "modular-webgl",
+      "webgl": true,
+      "core_deps": 0,
+      "modules": 8,
+      "self_contained": true
+    },
+    {
+      "slug": "visual-investigation",
+      "category": "inline-footage",
+      "webgl": false,
+      "core_deps": 0,
+      "modules": 0,
+      "self_contained": true
+    },
+    {
+      "slug": "watercolor",
+      "category": "modular-canvas2d",
+      "webgl": false,
+      "core_deps": 0,
+      "modules": 5,
+      "self_contained": true
+    },
+    {
+      "slug": "white-model",
+      "category": "modular-webgl",
+      "webgl": true,
+      "core_deps": 2,
+      "modules": 4,
+      "self_contained": false
+    },
+    {
+      "slug": "whiteboard",
+      "category": "modular-canvas2d",
+      "webgl": false,
+      "core_deps": 1,
+      "modules": 4,
+      "self_contained": false
+    },
+    {
+      "slug": "woodcut",
+      "category": "modular-webgl",
+      "webgl": true,
+      "core_deps": 1,
+      "modules": 20,
+      "self_contained": false
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>W8 frame-store probe</title>
+<style>html,body{margin:0;background:#000}#c{display:block}</style>
+<canvas id="c" width="1920" height="1080"></canvas>
+<script>
+// W8 frame-store PROBE — NOT a shipped style. The smallest page that exercises the inline-footage
+// page contract (STYLE_ENGINE_CONTRACT.md §1) against the canonical frame store, so the renderer
+// (engine/render_live) can be driven end to end to prove: assets/<clip>/NNN.jpg decode, async
+// render(t) is awaited, the three footage primitives (cut / freeze / slow-mo cross-blend) draw, and
+// a re-render is bit-identical. Deterministic: render(t) is a pure function of t — no Math.random,
+// no Date.now/performance.now. Reads frames_manifest.json to learn clip frame counts (produced by
+// resource/framestore.py); no hand-authored timeline needed.
+const W = 1920, H = 1080, FPS = 24;
+const cv = document.getElementById('c'), g = cv.getContext('2d');
+
+// --- LRU image cache over assets/<clip>/NNN.jpg (same pattern as the vendored footage styles) ---
+const CAP = 90, cache = new Map();
+function pad3(n){ return String(n).padStart(3, '0'); }
+function img(clip, f){
+  const src = `assets/${clip}/${pad3(f)}.jpg`;
+  if (cache.has(src)){ const v = cache.get(src); cache.delete(src); cache.set(src, v); return v; }
+  const p = new Promise(res => { const im = new Image();
+    im.onload = () => im.decode().then(() => res(im), () => res(im));
+    im.onerror = () => res(null); im.src = src; });
+  cache.set(src, p);
+  if (cache.size > CAP) cache.delete(cache.keys().next().value);
+  return p;
+}
+
+let MAN = {}, CLIPS = [], DUR = 0, SEG = [];
+async function boot(){
+  MAN = await (await fetch('frames_manifest.json')).json();
+  CLIPS = Object.keys(MAN).sort();
+  // Build a deterministic timeline: for each clip, 0.5s freeze on frame 1, then play to the end,
+  // then a 0.5s slow-mo cross-blend of the last two frames. All frame math, pure in t.
+  let t = 0;
+  for (const clip of CLIPS){
+    const n = MAN[clip].frame_count;
+    SEG.push({ t0: t, t1: t + 0.5, clip, f0: 1, f1: 1, mode: 'freeze' }); t += 0.5;
+    const play = Math.max(0.5, (n - 1) / FPS);
+    SEG.push({ t0: t, t1: t + play, clip, f0: 1, f1: n, mode: 'cut' }); t += play;
+    SEG.push({ t0: t, t1: t + 0.5, clip, f0: Math.max(1, n - 1), f1: n, mode: 'slowmo' }); t += 0.5;
+  }
+  DUR = t; window.DUR = DUR;
+  // Preload frame 1 of clip 1 so READY implies at least one decoded frame.
+  if (CLIPS.length) await img(CLIPS[0], 1);
+  window.READY = true;
+}
+const bootP = boot();
+
+function segAt(t){ for (const s of SEG) if (t >= s.t0 && t < s.t1) return s; return SEG[SEG.length - 1]; }
+
+window.render = async function(t){
+  await bootP;
+  g.fillStyle = '#000'; g.fillRect(0, 0, W, H);
+  const s = segAt(t); if (!s) return;
+  const u = s.t1 > s.t0 ? (t - s.t0) / (s.t1 - s.t0) : 0;
+  if (s.mode === 'slowmo'){
+    // fractional index between f0 and f1, cross-blended with globalAlpha (contract §2 slow-mo).
+    const im0 = await img(s.clip, s.f0), im1 = await img(s.clip, s.f1);
+    if (im0) g.drawImage(im0, 0, 0, W, H);
+    if (im1){ g.globalAlpha = u; g.drawImage(im1, 0, 0, W, H); g.globalAlpha = 1; }
+  } else {
+    const f = s.mode === 'freeze' ? s.f0 : Math.round(s.f0 + (s.f1 - s.f0) * u);
+    const im = await img(s.clip, Math.max(1, Math.min(MAN[s.clip].frame_count, f)));
+    if (im) g.drawImage(im, 0, 0, W, H);
+  }
+  // A tiny deterministic overlay (the "vector layer" stand-in) registered in source pixels.
+  g.fillStyle = 'rgba(255,91,31,0.9)'; g.fillRect(60, 60, 360 * u + 20, 10);
+  g.fillStyle = '#fff'; g.font = '40px sans-serif';
+  g.fillText(`${s.clip} ${s.mode} f${s.f0}-${s.f1}`, 60, 130);
+};
+window.TEXTS = t => { const s = segAt(t); return s ? `${s.clip} ${s.mode}` : ''; };
+</script>

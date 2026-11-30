@@ -1,0 +1,26 @@
+{
+  "id": "edit.audio_normalize",
+  "name": "Audio loudness normalize",
+  "version": "39142c5ea7bc736afd305cdc136df440b452d062",
+  "source": {
+    "repo": "",
+    "commit": "39142c5ea7bc736afd305cdc136df440b452d062",
+    "license": "MIT",
+    "path": "ffmpeg_normalize/_media_file.py"
+  },
+  "provenance": "audio_normalize/PROVENANCE.md",
+  "artifact_type": "normalized-audio",
+  "input_kinds": ["footage", "video"],
+  "params_schema": {
+    "normalize": {"type": "boolean", "default": true, "desc": "apply EBU R128 loudness normalization; false = raw audio transcode (still segment-aligned at mux)"},
+    "target_i": {"type": "number", "default": -16, "desc": "integrated loudness target in LUFS"},
+    "target_tp": {"type": "number", "default": -1.5, "desc": "max true peak in dBTP"},
+    "target_lra": {"type": "number", "default": 11, "desc": "loudness range target in LU"},
+    "sample_rate": {"type": "number", "default": 48000, "desc": "output sample rate (Hz)"},
+    "channels": {"type": "number", "default": 2, "desc": "output channel count"}
+  },
+  "determinism": {"seeded": true, "note": "ffmpeg loudnorm single-pass → pcm_s16le is a pure function of bytes+params (+bitexact)"},
+  "runtime": ["ffmpeg-normalize", "ffmpeg"],
+  "entrypoint": "audio_normalize:run",
+  "io": {"input": "footage", "output": "normalized-audio"}
+}

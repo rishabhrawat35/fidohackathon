@@ -1,0 +1,313 @@
+/* fonts deduped into styles/_shared/fonts/. */
+/* Font faces the 15 films load (pages served from the repo root). The font files are not in the repo:
+   put each file at the path in its url(); assets/fonts/README.md lists them. */
+@font-face {
+  font-family: 'Alibaba PuHuiTi';
+  src: url(../../_shared/fonts/AlibabaPuHuiTi-3-105-Heavy.ttf) format('truetype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: 'Alibaba PuHuiTi';
+  src: url(../../_shared/fonts/AlibabaPuHuiTi-3-115-Black.ttf) format('truetype');
+  font-weight: 1000;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: 'Alibaba PuHuiTi';
+  src: url(../../_shared/fonts/AlibabaPuHuiTi-3-55-Regular.ttf) format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: 'Alibaba PuHuiTi';
+  src: url(../../_shared/fonts/AlibabaPuHuiTi-3-65-Medium.ttf) format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: 'Alibaba PuHuiTi';
+  src: url(../../_shared/fonts/AlibabaPuHuiTi-3-85-Bold.ttf) format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: 'Alimama ShuHeiTi';
+  src: url(../../_shared/fonts/AlimamaShuHeiTi-Bold.ttf) format('truetype');
+  font-weight: 1 1000;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: 'Douyin Sans';
+  src: url(../../_shared/fonts/DouyinSansBold.ttf) format('truetype');
+  font-weight: 1 1000;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: 'Fusion Pixel 12';
+  src: url(../../_shared/fonts/fusion-pixel-12px-proportional-zh_hans.ttf) format('truetype');
+  font-weight: 1 1000;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: 'HarmonyOS Sans SC';
+  src: url(../../_shared/fonts/HarmonyOS_Sans_SC_Black.ttf) format('truetype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: 'HarmonyOS Sans SC';
+  src: url(../../_shared/fonts/HarmonyOS_Sans_SC_Bold.ttf) format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: 'HarmonyOS Sans SC';
+  src: url(../../_shared/fonts/HarmonyOS_Sans_SC_Light.ttf) format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: 'HarmonyOS Sans SC';
+  src: url(../../_shared/fonts/HarmonyOS_Sans_SC_Medium.ttf) format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: 'HarmonyOS Sans SC';
+  src: url(../../_shared/fonts/HarmonyOS_Sans_SC_Regular.ttf) format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: 'Long Cang';
+  src: url(../../_shared/fonts/LongCang-Regular.ttf) format('truetype');
+  font-weight: 1 1000;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: 'LXGW Marker Gothic';
+  src: url(../../_shared/fonts/LXGWMarkerGothic-Regular.ttf) format('truetype');
+  font-weight: 1 1000;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: 'Noto Sans SC';
+  src: url(../../_shared/fonts/NotoSansSC-VF.ttf) format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: 'Noto Serif SC';
+  src: url(../../_shared/fonts/NotoSerifSC-VF.ttf) format('truetype');
+  font-weight: 200 900;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: 'Resource Han Rounded';
+  src: url(../../_shared/fonts/ResourceHanRoundedCN-Bold.ttf) format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: 'Resource Han Rounded';
+  src: url(../../_shared/fonts/ResourceHanRoundedCN-Heavy.ttf) format('truetype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: 'ZCOOL KuaiLe';
+  src: url(../../_shared/fonts/ZCOOLKuaiLe-Regular.ttf) format('truetype');
+  font-weight: 1 1000;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: 'Anton';
+  src: url(../../_shared/fonts/Anton-Regular.ttf) format('truetype');
+  font-weight: 1 1000;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: 'Archivo';
+  src: url(../../_shared/fonts/Archivo-Italic-VF.ttf) format('truetype');
+  font-weight: 100 900;
+  font-style: italic;
+  font-stretch: 62% 125%;
+  font-display: block;
+}
+@font-face {
+  font-family: 'Bebas Neue';
+  src: url(../../_shared/fonts/BebasNeue-Regular.ttf) format('truetype');
+  font-weight: 1 1000;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: 'Caveat';
+  src: url(../../_shared/fonts/Caveat-VF.ttf) format('truetype');
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: 'Chakra Petch';
+  src: url(../../_shared/fonts/ChakraPetch-SemiBold.ttf) format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: 'Cormorant Garamond';
+  src: url(../../_shared/fonts/CormorantGaramond-VF.ttf) format('truetype');
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: 'DM Sans';
+  src: url(../../_shared/fonts/DMSans-VF.ttf) format('truetype');
+  font-weight: 100 1000;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: 'Fredoka';
+  src: url(../../_shared/fonts/Fredoka-VF.ttf) format('truetype');
+  font-weight: 300 700;
+  font-style: normal;
+  font-stretch: 75% 125%;
+  font-display: block;
+}
+@font-face {
+  font-family: 'IBM Plex Mono';
+  src: url(../../_shared/fonts/IBMPlexMono-Medium.ttf) format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: 'IBM Plex Mono';
+  src: url(../../_shared/fonts/IBMPlexMono-SemiBold.ttf) format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: 'Instrument Serif';
+  src: url(../../_shared/fonts/InstrumentSerif-Italic.ttf) format('truetype');
+  font-weight: 1 1000;
+  font-style: italic;
+  font-display: block;
+}
+@font-face {
+  font-family: 'Instrument Serif';
+  src: url(../../_shared/fonts/InstrumentSerif-Regular.ttf) format('truetype');
+  font-weight: 1 1000;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: 'Inter';
+  src: url(../../_shared/fonts/Inter-VF.ttf) format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  src: url(../../_shared/fonts/JetBrainsMono-VF.ttf) format('truetype');
+  font-weight: 100 800;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: 'Luckiest Guy';
+  src: url(../../_shared/fonts/LuckiestGuy-Regular.ttf) format('truetype');
+  font-weight: 1 1000;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: 'Michroma';
+  src: url(../../_shared/fonts/Michroma-Regular.ttf) format('truetype');
+  font-weight: 1 1000;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: 'Poppins';
+  src: url(../../_shared/fonts/Poppins-Black.ttf) format('truetype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: 'Poppins';
+  src: url(../../_shared/fonts/Poppins-SemiBold.ttf) format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: 'Press Start 2P';
+  src: url(../../_shared/fonts/PressStart2P-Regular.ttf) format('truetype');
+  font-weight: 1 1000;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: 'Rajdhani';
+  src: url(../../_shared/fonts/Rajdhani-Bold.ttf) format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: 'Rajdhani';
+  src: url(../../_shared/fonts/Rajdhani-SemiBold.ttf) format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: 'Sora';
+  src: url(../../_shared/fonts/Sora-VF.ttf) format('truetype');
+  font-weight: 100 800;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: 'Unbounded';
+  src: url(../../_shared/fonts/Unbounded-VF.ttf) format('truetype');
+  font-weight: 200 900;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: 'VT323';
+  src: url(../../_shared/fonts/VT323-Regular.ttf) format('truetype');
+  font-weight: 1 1000;
+  font-style: normal;
+  font-display: block;
+}

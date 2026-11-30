@@ -1,0 +1,21 @@
+{
+  "id": "edit.scene_detect",
+  "name": "Shot / scene boundary detection",
+  "version": "008aa740ba940cd6cbf9abe726f4127fc92f40fc",
+  "source": {
+    "repo": "",
+    "commit": "008aa740ba940cd6cbf9abe726f4127fc92f40fc",
+    "license": "BSD-3-Clause",
+    "path": "scenedetect/detectors/content_detector.py"
+  },
+  "provenance": "scene_detect/PROVENANCE.md",
+  "artifact_type": "scenes",
+  "input_kinds": ["footage", "video"],
+  "params_schema": {
+    "threshold": {"type": "number", "default": 0.4, "desc": "scene-change score cutoff (0..1); higher = fewer cuts"}
+  },
+  "determinism": {"seeded": true, "note": "ffmpeg scene score is a pure function of bytes+threshold"},
+  "runtime": ["scenedetect", "ffmpeg"],
+  "entrypoint": "scene_detect:run",
+  "io": {"input": "footage", "output": "scenes"}
+}

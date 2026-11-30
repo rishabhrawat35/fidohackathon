@@ -1,0 +1,22 @@
+{
+  "id": "edit.silence_cut",
+  "name": "Silence / dead-air cut",
+  "version": "654a5138cd50767a63a6644c89c667e75d894d88",
+  "source": {
+    "repo": "",
+    "commit": "654a5138cd50767a63a6644c89c667e75d894d88",
+    "license": "Unlicense",
+    "path": "auto_editor/analyze.py"
+  },
+  "provenance": "silence_cut/PROVENANCE.md",
+  "artifact_type": "cut-list",
+  "input_kinds": ["footage", "video"],
+  "params_schema": {
+    "floor_db": {"type": "number", "default": -30, "desc": "silence floor in dBFS; quieter than this counts as silence"},
+    "gap_s": {"type": "number", "default": 0.5, "desc": "a silent span at least this long is dead air to remove"}
+  },
+  "determinism": {"seeded": true, "note": "ffmpeg silencedetect is a pure function of bytes+params"},
+  "runtime": ["auto-editor", "ffmpeg"],
+  "entrypoint": "silence_cut:run",
+  "io": {"input": "footage", "output": "cut-list"}
+}
