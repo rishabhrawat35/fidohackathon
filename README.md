@@ -20,7 +20,7 @@ The first run builds the image, which includes a headless browser, ffmpeg, and a
 tool, so it takes a few minutes. When it is ready, open:
 
 ```
-http://localhost:8000
+http://localhost:3000
 ```
 
 You will see the main screen right away. Pick a style, paste a script, and click Build. Your reel
