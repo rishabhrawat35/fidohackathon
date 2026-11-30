@@ -99,6 +99,7 @@ async function build() {
     style_ids: [selectedId],
     prompt: script,
     content_type: "reel",
+    target_aspect: "9:16",   // reels are vertical (1080x1920)
     captions_enabled: captions,
     mode: "specific",
     script: script,
