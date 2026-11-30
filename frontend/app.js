@@ -92,11 +92,7 @@ function applySelection() {
 async function build() {
   if (!selectedId) return;
   clearError($("build-error"));
-  // Generating a reel needs an Anthropic API key. If it is not set, guide the user to add it
-  // instead of starting a build that cannot author.
-  let health = {};
-  try { health = await getJSON("/api/health"); } catch (e) { /* treat as missing */ }
-  if (!health.ai_authoring) { showKeyModal(); return; }
+  // Build always renders: with no key it uses the built-in baseline, with a key it is AI-authored.
   const captions = $("feat-captions").checked;
   const script = $("script").value;
   const body = {
@@ -294,6 +290,27 @@ $("footage").addEventListener("change", (e) => {
 
 $("build").addEventListener("click", build);
 
+// ---- key-upgrade note (non-blocking; baseline renders regardless) --------
+async function initKeyNote() {
+  let health = {};
+  try { health = await getJSON("/api/health"); } catch (e) { return; }
+  if (health.ai_authoring) return;   // key present — no note needed
+  const bar = $("build").closest("div");
+  if (!bar || document.getElementById("key-note")) return;
+  const note = document.createElement("div");
+  note.id = "key-note";
+  note.style.cssText =
+    "display:flex;align-items:center;gap:6px;margin-top:8px;color:#6b7280;font-size:13px;";
+  note.innerHTML =
+    '<i class="ti ti-info-circle" style="font-size:15px"></i>' +
+    "<span>No API key set — rendering the built-in baseline. " +
+    '<a href="#" id="key-note-how" style="color:#2563eb;text-decoration:none">' +
+    "Add an Anthropic key</a> for AI-authored reels.</span>";
+  bar.parentNode.insertBefore(note, bar.nextSibling);
+  document.getElementById("key-note-how").addEventListener("click", (e) => { e.preventDefault(); showKeyModal(); });
+}
+
 // ---- init ----------------------------------------------------------------
 loadStyles();
 loadCreations();
+initKeyNote();
